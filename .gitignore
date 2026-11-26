@@ -1,0 +1,5 @@
+.DS_Store
+plugin/build/
+worker/__pycache__/
+*.pyc
+StemSplitter_Cache/
